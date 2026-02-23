@@ -47,7 +47,7 @@ pip install -r requirements.txt
 - 若使用 Ollama，請確保本機已安裝並啟動 Ollama daemon，且模型已下載。
 
 **使用方式**
-1. CLI（互動式）
+1. 互動式 CLI
 
 ```bash
 python main.py
